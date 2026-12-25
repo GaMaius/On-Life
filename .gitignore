@@ -4,3 +4,6 @@
 **/.env
 !.env.example
 !**/.env.example
+serviceAccountKey.json
+**/serviceAccountKey.json
+*-firebase-adminsdk-*.json
